@@ -1,0 +1,15 @@
+{
+  "action": "stop",
+  "aws_caller_arn": "arn:aws:iam::091957637122:user/Maya_Akl",
+  "host": "DESKTOP-9M20I3O",
+  "instance_id": "i-0c074e3dbed7a45df",
+  "instance_type": "g4dn.xlarge",
+  "kind": "intent",
+  "observed_state": "running",
+  "op_id": "op-20261208T202033Z-6466",
+  "operator_declared": "Maya",
+  "operator_verified": false,
+  "region": "us-west-2",
+  "schema": 1,
+  "ts_utc": "2026-12-08T20:22:06Z"
+}
