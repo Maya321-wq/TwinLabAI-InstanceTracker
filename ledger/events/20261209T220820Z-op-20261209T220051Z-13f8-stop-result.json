@@ -1,0 +1,17 @@
+{
+  "action": "stop",
+  "aws_caller_arn": "arn:aws:iam::091957637122:user/Maya_Akl",
+  "host": "DESKTOP-9M20I3O",
+  "instance_id": "i-0c074e3dbed7a45df",
+  "instance_type": "g4dn.xlarge",
+  "kind": "result",
+  "note": "untracked session: no start record found",
+  "observed_state": "stopped",
+  "op_id": "op-20261209T220051Z-13f8",
+  "operator_declared": "Maya",
+  "operator_verified": false,
+  "outcome": "success",
+  "region": "us-west-2",
+  "schema": 1,
+  "ts_utc": "2026-12-09T22:08:20Z"
+}
