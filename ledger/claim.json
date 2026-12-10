@@ -1,0 +1,12 @@
+{
+  "action": "start",
+  "created_utc": "2026-12-10T14:47:19Z",
+  "expires_utc": "2026-12-10T15:47:19Z",
+  "host": "DESKTOP-9M20I3O",
+  "instance_id": "i-0c074e3dbed7a45df",
+  "op_id": "op-20261210T144649Z-15cf",
+  "operator_declared": "Maya",
+  "operator_verified": false,
+  "region": "us-west-2",
+  "schema": 1
+}
