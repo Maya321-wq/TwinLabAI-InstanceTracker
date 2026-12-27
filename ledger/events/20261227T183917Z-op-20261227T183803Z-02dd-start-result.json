@@ -1,0 +1,17 @@
+{
+  "action": "start",
+  "aws_caller_arn": "arn:aws:iam::091957637122:user/Maya_Akl",
+  "aws_launch_time": "2026-12-27T18:38:56+00:00",
+  "host": "DESKTOP-9M20I3O",
+  "instance_id": "i-0c074e3dbed7a45df",
+  "instance_type": "g4dn.xlarge",
+  "kind": "result",
+  "observed_state": "running",
+  "op_id": "op-20261227T183803Z-02dd",
+  "operator_declared": "Maya",
+  "operator_verified": false,
+  "outcome": "success",
+  "region": "us-west-2",
+  "schema": 1,
+  "ts_utc": "2026-12-27T18:39:17Z"
+}
